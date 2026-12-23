@@ -1,6 +1,7 @@
 {
   "domain": "tplink_local",
   "name": "TP-Link Local Assistant",
+  "categories": ["plugs_switches", "lighting.bulbs_lamps"],
   "codeowners": [
     "@daredoole"
   ],
