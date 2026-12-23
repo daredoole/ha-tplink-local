@@ -1,0 +1,68 @@
+{
+  "title": "TP-Link Local Assistant",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up local enrollment",
+        "description": "Connect lights, plugs and switches already discovered by TP-Link Smart Home. Leave both fields empty for manual authentication. To reuse one account, enter it below. Credentials are encrypted with a local key. Protect backups containing the key. No login is attempted until you approve a device.",
+        "data": {
+          "username": "TP-Link email",
+          "password": "TP-Link password"
+        }
+      },
+      "reconfigure": {
+        "title": "Replace the saved account",
+        "description": "Enter a replacement login or select Forget saved account with both fields blank. Native TP-Link can keep an in-memory login until restart. Existing devices stay paired.",
+        "data": {
+          "username": "TP-Link email",
+          "password": "TP-Link password",
+          "forget": "Forget saved account"
+        }
+      }
+    },
+    "error": {
+      "incomplete": "Enter both fields or leave both empty.",
+      "key": "Cannot use the local key file. Check its owner and permissions.",
+      "choose_action": "Enter both fields to replace the account or leave them empty and select Forget saved account."
+    },
+    "abort": {
+      "already_configured": "Already installed. Use Configure to add devices.",
+      "reconfigure_successful": "Account preference updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Add a discovered device",
+        "description": "Check the MAC, address and model in your router. Submit to add a trusted device using the saved account if required, or select Settings to manage discovery. Network placement stays unchanged.",
+        "data": {
+          "device": "Detected device"
+        }
+      },
+      "settings": {
+        "title": "Discovery and enrollment",
+        "description": "Eligible devices: {count}. Account: {account}. Use Reconfigure to save or remove an account. Leave networks empty to accept private IPv4 addresses, or enter up to 16 comma-separated networks such as 10.2.3.0/24. Filtering only affects this helper. Native discovery still runs.",
+        "data": {
+          "notify": "Notify me about new devices",
+          "reuse": "Use my saved account when I approve a device",
+          "publish_event": "Send a local event after enrollment",
+          "networks": "Trusted networks (optional)"
+        },
+        "data_description": {
+          "publish_event": "Shares the MAC, IP address, model and entry ID on the Home Assistant event bus. No router changes are performed.",
+          "reuse": "Turning this off keeps the encrypted account. Native TP-Link may still cache a login until restart."
+        }
+      }
+    },
+    "abort": {
+      "stale": "The selection changed or enrollment is busy. Reopen Configure.",
+      "account": "Saved login unavailable or disabled. Check Settings and Reconfigure, or finish in TP-Link Smart Home.",
+      "key": "Unable to unlock the saved account. Check the key or reconfigure.",
+      "native": "Setup did not complete. Review the device in TP-Link Smart Home before trying again.",
+      "verify": "Check the entry in TP-Link Smart Home before proceeding with network changes."
+    },
+    "error": {
+      "invalid_network": "Enter valid private IPv4 networks with network addresses and prefix lengths. Separate entries with commas."
+    }
+  }
+}

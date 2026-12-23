@@ -1,0 +1,18 @@
+{
+  "domain": "tplink_local",
+  "name": "TP-Link Local Assistant",
+  "codeowners": [
+    "@daredoole"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "tplink",
+    "persistent_notification"
+  ],
+  "documentation": "https://github.com/daredoole/ha-tplink-local#readme",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/daredoole/ha-tplink-local/issues",
+  "single_config_entry": true,
+  "version": "0.2.0"
+}

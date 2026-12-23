@@ -1,0 +1,9 @@
+homeassistant==2026.12.3
+python-kasa[speedups]==0.13.0
+ha-ffmpeg==3.2.2
+PyTurboJPEG==1.8.3
+av==19.0.2
+numpy==2.3.2
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.8
